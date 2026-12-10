@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zane Digital — Practical Guides, Trackers &amp; Templates</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-hover: #1b2744;
+      --border: #253352;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-warm: #f59e0b;
+      --free: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172542 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 40px 18px 64px;
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-warm);
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .bio {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .shops {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 26px 0 34px;
+    }
+    .shop-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 14px;
+      font-weight: 700;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .shop-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .shop-btn span {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--muted);
+      margin: 26px 0 12px;
+    }
+    .card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .card.featured {
+      border-color: rgba(16, 185, 129, 0.55);
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.10), var(--surface));
+    }
+    .card-info h2 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .card-info p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .price {
+      flex-shrink: 0;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .price.free {
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      border-color: rgba(16, 185, 129, 0.35);
+    }
+    footer {
+      text-align: center;
+      margin-top: 38px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    @media (max-width: 480px) {
+      .shops { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Zane Digital</div>
+      <h1>Plan it. Track it. Code it.</h1>
+      <p class="bio">
+        No-fluff digital guides, Google Sheets trackers, and Canva templates for learning programming logic, studying with AI, and running solo creator businesses.
+      </p>
+    </header>
+
+    <div class="shops">
+      <a class="shop-btn" href="https://zanedig.gumroad.com/" target="_blank" rel="noopener">
+        Gumroad Store
+        <span>Coding Guides &amp; Google Sheets</span>
+      </a>
+      <a class="shop-btn" href="http://zanedigitaldesign.etsy.com/" target="_blank" rel="noopener">
+        Etsy Shop
+        <span>Canva Kits &amp; Everset Tracker</span>
+      </a>
+    </div>
+
+    <div class="section-title">Start Free</div>
+    <a class="card featured" href="https://zanedig.gumroad.com/l/The_3_Questions_Framework" target="_blank" rel="noopener">
+      <div class="card-info">
+        <h2>The 3 Questions Framework</h2>
+        <p>Free 5-page guide that fixes the #1 reason beginners freeze at a blank code editor.</p>
+      </div>
+      <div class="price free">Free ($0+)</div>
+    </a>
+
+    <div class="section-title">Creator &amp; Solo Business Trackers (Google Sheets)</div>
+    <a class="card" href="https://zanedig.gumroad.com/l/YTTracker" target="_blank" rel="noopener">
+      <div class="card-info">
+        <h2>Multi-Channel Faceless YouTube Tracker</h2>
+        <p>6-tab Google Sheets pipeline for 2–5+ channels, 4,000 watch hours &amp; RPM earnings.</p>
+      </div>
+      <div class="price">$17</div>
+    </a>
+
+    <a class="card" href="https://zanedig.gumroad.com/l/dfemnd" target="_blank" rel="noopener">
+      <div class="card-info">
+        <h2>Solo Agency Cash-Flow &amp; Tax Reserve Tracker</h2>
+        <p>Automated Google Sheets tracker for retainers, expenses, tax reserves &amp; take-home pay.</p>
+      </div>
+      <div class="price">$18</div>
+    </a>
+
+    <div class="section-title">Programming &amp; AI Study Guides</div>
+    <a class="card" href="https://zanedig.gumroad.com/l/logic-first-python" target="_blank" rel="noopener">
+      <div class="card-info">
+        <h2>Logic First Python</h2>
+        <p>47-page guide teaching you how to think like a programmer before writing syntax.</p>
+      </div>
+      <div class="price">$7</div>
+    </a>
+
+    <a class="card" href="https://zanedig.gumroad.com/l/logic_first_foundations" target="_blank" rel="noopener">
+      <div class="card-info">
+        <h2>Logic First Foundations</h2>
+        <p>Pseudocode, flowcharts, dry running &amp; the 5 core patterns behind every program.</p>
+      </div>
+      <div class="price">$12</div>
+    </a>
+
+    <a class="card" href="https://zanedig.gumroad.com/l/The-AI-Student" target="_blank" rel="noopener">
+      <div class="card-info">
+        <h2>The AI Student (University Edition)</h2>
+        <p>15 copy-paste ChatGPT &amp; Claude study prompts built on cognitive learning science.</p>
+      </div>
+      <div class="price">$9</div>
+    </a>
+
+    <div class="section-title">Canva Templates &amp; Fitness Trackers</div>
+    <a class="card" href="http://zanedigitaldesign.etsy.com/" target="_blank" rel="noopener">
+      <div class="card-info">
+        <h2>Etsy Storefront — ZaneDigitalDesign</h2>
+        <p>Social Media Manager Canva kits, client onboarding packs &amp; Everset workout tracker.</p>
+      </div>
+      <div class="price">Visit Etsy</div>
+    </a>
+
+    <footer>
+      <a href="https://www.pinterest.com/Zanedigital01/" target="_blank" rel="noopener">Pinterest</a>
+      &middot;
+      <a href="https://zanedig.gumroad.com/" target="_blank" rel="noopener">Gumroad</a>
+      &middot;
+      <a href="http://zanedigitaldesign.etsy.com/" target="_blank" rel="noopener">Etsy</a>
+    </footer>
+  </div>
+</body>
+</html>
